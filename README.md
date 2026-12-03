@@ -2,6 +2,8 @@
 
 Godot 4.x 2D platformer vertical slice with Hollow Knight-like movement. The project is a minimal skeleton: Hub and BossRoom, placeholder player and boss, scene transitions, basic HUD, and a SceneManager that keeps the player persistent across levels.
 
+This game was made for the “Игровое варенье” game jam, which took place on January 5–6, 2025. The jam’s theme was “Ирония судьбы или...”
+
 ## Current Status
 - Vertical slice runs with two scenes: `Hub` and `BossRoom`.
 - Player can move left/right and jump with coyote time, jump buffer, and max fall speed.
